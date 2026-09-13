@@ -1,7 +1,10 @@
-# 流影瞬光
+# flowlight
 
-本项目面向边缘视觉系统在高维动态图像感知中面临的带宽与功耗瓶颈，提出一种基于可编程光响应器件（Te/TeSe异质结）的新型压缩感知架构。核心思路是将压缩感知测量矩阵直接映射为器件阵列的光响应度空间分布，在传感器前端以物理方式完成光信号的加权与压缩编码，从而省去传统DMD/SLM等外部调制结构，显著降低数据传输与处理开销。  项目当前聚焦两大研究方向：一是可学习测量矩阵，通过端到端训练联合优化器件物理约束与测量矩阵参数统固定随机矩阵的性，使压缩编码自适应于动态场景的时空特征；二是压缩域动态图像生成，直接从低维压缩测量序列中学习动态视觉信息的生成模型，实现高效的动态视觉感知。该系统在无人机动态视觉、实时目标跟踪、边缘智能监控、AR 交互等场景具有广阔应用前景，旨在实现硬件-算法协同优化的闭环。
+This project addresses the bandwidth and power bottlenecks faced by edge vision systems in high-dimensional dynamic image perception, by proposing a novel compressive sensing architecture based on programmable photoresponsive devices (Te/TeSe heterojunctions). The core idea is to directly map the compressive sensing measurement matrix onto the spatial distribution of photoresponsivity in a device array, so that weighted optical encoding and compression are physically performed at the sensor front end. This eliminates the need for external modulation structures such as DMD/SLM, significantly reducing data transmission and processing overhead.
 
+The project focuses on two major research directions: (1) **learnable measurement matrices**, where end-to-end training jointly optimizes device physical constraints and measurement matrix parameters to overcome the limitations of fixed random matrices, enabling compression encoding that adapts to the spatiotemporal characteristics of dynamic scenes; and (2) **compressed-domain dynamic image generation**, which learns generative models of dynamic visual information directly from low-dimensional compressed measurement sequences for efficient dynamic visual perception.
+
+The system holds broad application prospects in UAV dynamic vision, real-time object tracking, edge intelligent surveillance, and AR interaction, aiming to establish a closed loop of hardware–algorithm co-optimization.
 
 
 
